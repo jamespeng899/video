@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的在线影院</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 引入图标库 (用于播放、关闭等图标) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- 顶部导航栏 -->
+    <header class="main-header">
+        <div class="header-content">
+            <!-- 将 'images/logo.png' 替换为你的Logo图片 -->
+            <img src="https://placehold.co/120x35/000000/FFFFFF?text=LOGO" alt="Logo" class="logo">
+            <nav class="main-nav">
+                <a href="#" class="nav-link active">首页</a>
+                <a href="#" class="nav-link">剧集</a>
+                <a href="#" class="nav-link">电影</a>
+                <a href="#" class="nav-link">最新上映</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 英雄区域 (精选大片) -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">星际穿越</h1>
+            <p class="hero-description">
+                在地球的末日，一支由探险家组成的团队接下了人类历史上最重要的一项任务：穿越遥远的星系，为人类寻找一个新的家园。
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-play" data-video-src="videos/main-trailer.mp4">
+                    <i class="fas fa-play"></i> 播放
+                </button>
+                <button class="btn btn-info">
+                    <i class="fas fa-info-circle"></i> 更多信息
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 主内容区域 -->
+    <main class="main-content">
+        <!-- 分类一: 热门精选 -->
+        <section class="category-row">
+            <h2 class="category-title">热门精选</h2>
+            <div class="carousel">
+                <div class="carousel-inner">
+                    <!-- 视频卡片 -->
+                    <div class="video-card" data-video-src="videos/video1.mp4">
+                        <img src="images/poster1.jpg" alt="视频海报1" onerror="this.onerror=null;this.src='https://placehold.co/300x450/111/FFF?text=Poster+1';">
+                    </div>
+                    <div class="video-card" data-video-src="videos/video2.mp4">
+                        <img src="images/poster2.jpg" alt="视频海报2" onerror="this.onerror=null;this.src='https://placehold.co/300x450/111/FFF?text=Poster+2';">
+                    </div>
+                    <div class="video-card" data-video-src="videos/video3.mp4">
+                        <img src="images/poster3.jpg" alt="视频海报3" onerror="this.onerror=null;this.src='https://placehold.co/300x450/111/FFF?text=Poster+3';">
+                    </div>
+                    <div class="video-card" data-video-src="videos/video4.mp4">
+                        <img src="images/poster4.jpg" alt="视频海报4" onerror="this.onerror=null;this.src='https://placehold.co/300x450/111/FFF?text=Poster+4';">
+                    </div>
+                    <div class="video-card" data-video-src="videos/video5.mp4">
+                        <img src="images/poster5.jpg" alt="视频海报5" onerror="this.onerror=null;this.src='https://placehold.co/300x450/111/FFF?text=Poster+5';">
+                    </div>
+                    <div class="video-card" data-video-src="videos/video6.mp4">
+                        <img src="images/poster6.jpg" alt="视频海报6" onerror="this.onerror=null;this.src='https://placehold.co/300x450/111/FFF?text=Poster+6';">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 分类二: 科幻巨制 -->
+        <section class="category-row">
+            <h2 class="category-title">科幻巨制</h2>
+            <div class="carousel">
+                <div class="carousel-inner">
+                    <div class="video-card" data-video-src="videos/video7.mp4">
+                        <img src="images/poster7.jpg" alt="视频海报7" onerror="this.onerror=null;this.src='https://placehold.co/300x450/111/FFF?text=Poster+7';">
+                    </div>
+                    <div class="video-card" data-video-src="videos/video8.mp4">
+                        <img src="images/poster8.jpg" alt="视频海报8" onerror="this.onerror=null;this.src='https://placehold.co/300x450/111/FFF?text=Poster+8';">
+                    </div>
+                    <!-- 添加更多视频卡片 -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- 你可以复制上面的 'category-row' 来添加更多分类 -->
+
+    </main>
+
+    <!-- 视频播放器模态框 (默认隐藏) -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <video id="modalVideoPlayer" width="100%" controls autoplay></video>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
